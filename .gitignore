@@ -1,0 +1,7 @@
+/worker
+/tests/unit
+*.exe
+.vscode/
+.idea/
+
+.DS_Store
